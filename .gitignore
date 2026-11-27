@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Tool outputs & sensitive local mappings (NEVER commit)
+shuan_output/
+output/
+*_本地还原映射_严禁外发.json
+*_已脱敏_*
+*_安全核验报告.md
+*_安全核验清单.json
+*_SQL合规审计报告.md
+
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# OS & Editor / Agent local settings
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+.gemini/
+.cursor/
